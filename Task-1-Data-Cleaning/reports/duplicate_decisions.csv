@@ -1,0 +1,9 @@
+CustomerID,RowsReviewed,KeptOriginalRowIndex,DroppedOriginalRowIndexes,Reason
+ZL-100015,2,1209,14,"Selected the only record consistent with plan price, streaming add-on and contract discount."
+ZL-100067,2,66,3441,"Selected the only record consistent with plan price, streaming add-on and contract discount."
+ZL-103105,2,132,3133,Evidence inconclusive; retained first record as instructed by the cleaning guide.
+ZL-102113,2,828,2135,"Selected the only record consistent with plan price, streaming add-on and contract discount."
+ZL-100879,2,885,3411,Evidence inconclusive; retained first record as instructed by the cleaning guide.
+ZL-100977,2,985,2624,"Selected the only record consistent with plan price, streaming add-on and contract discount."
+ZL-101992,2,1497,2014,Evidence inconclusive; retained first record as instructed by the cleaning guide.
+ZL-102986,2,1764,3014,Evidence inconclusive; retained first record as instructed by the cleaning guide.

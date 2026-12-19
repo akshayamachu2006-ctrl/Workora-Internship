@@ -1,0 +1,17 @@
+CustomerID,SignupDate,City,State,Gender,AgeBand,Plan,ContractType,PaymentMethod,PaperlessBilling,MonthlyChargeINR,TotalChargesINR,TenureMonths,SupportTickets90d,AvgMonthlyDataGB,StreamingAddOn,Churned,ChurnDate
+ZL-100015,2025-08-27,Indore,Madhya Pradesh,Male,18-24,Ultra 1 Gbps,One year,Credit card,No,2148,31298.44,15,1,512.7,Y,No,
+ZL-100067,2026-01-02,Ahmedabad,Gujarat,Female,35-44,Standard 100,One year,UPI AutoPay,Yes,649,6338.83,10,0,193.8,No,No,
+ZL-103105,2026-01-20,Calcutta,West Bengal,Male,25-34,Standard 150 + OTT,One year,UPI AutoPay,No,899,8900.26,10,2,103.7,Yes,No,
+ZL-102113,2026-04-26,Guwahati,Assam,Female,35-44,Standard 100,Month-to-month,Netbanking,No,848,5779.64,7,2,170.8,Yes,No,
+ZL-100879,03-09-2024,Kochi,Kerala,Male,25-34,Standard 100,One year,UPI AutoPay,Yes,Rs. 599,1190.57,2,0,119.9,No,Yes,2024-11-24
+ZL-100977,2025-01-13,Chandigarh,Chandigarh,Female,18-24,Basic 40,month to month,UPI AutoPay,Yes,499,9389.77,19,0,92.6,No,Yes,2026-08-23
+ZL-100015,2025-08-27,Indore,Madhya Pradesh,Male,18-24,Ultra 1 Gbps,Month-to-month,Credit card,No,2148,31298.44,15,2,512.7,Y,No,
+ZL-101992,2025-10-16,Vadodara,Gujarat,Male,35-44,Ultra 1 Gbps,Month-to-month,UPI autopay,Yes,1999,19722.56,10,2,397.0,No,Yes,2026-08-25
+ZL-102986,2024-11-14,Bengaluru,Karnataka,Female,35-44,Standard 100,One year,Credit card,Yes,Rs. 649,3236.53,5,1,144.5,No,Yes,2025-05-06
+ZL-101992,2025-10-16,Vadodara,Gujarat,Male,35-44,Ultra 1 Gbps,Monthly,UPI autopay,Yes,1999,19722.56,10,1,397.0,No,Yes,2026-08-25
+ZL-102113,2026-04-26,Guwahati,Assam,Female,35-44,Standard 100,One year,Netbanking,No,848,5779.64,7,1,170.8,Yes,No,
+ZL-100977,2025-01-13,Chandigarh,Chandigarh,Female,18-24,Basic 40,One year,UPI AutoPay,Yes,499,9389.77,19,1,92.6,No,Yes,2026-08-23
+ZL-102986,2024-11-14,Bengaluru,Karnataka,Female,35-44,Standard 100,One year,Credit card,Yes,Rs. 649,3236.53,5,0,144.5,No,Yes,2025-05-06
+ZL-103105,2026-01-20,Calcutta,West Bengal,Male,25-34,Standard 150 + OTT,one year,UPI AutoPay,No,899,8900.26,10,1,103.7,Yes,No,
+ZL-100879,03-09-2024,Kochi,Kerala,Male,25-34,Standard 100,One year,UPI AutoPay,Yes,Rs. 599,1190.57,2,1,119.9,No,Yes,2024-11-24
+ZL-100067,2026-01-02,Ahmedabad,Gujarat,Female,35-44,Standard 100,Month-to-month,UPI AutoPay,Yes,649,6338.83,10,1,193.8,No,No,
