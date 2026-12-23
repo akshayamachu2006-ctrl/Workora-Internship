@@ -1,0 +1,112 @@
+WORKORA TASK KIT
+Data Analytics - Task 3 of 7: Web Traffic Analytics
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+Zephyrlink Fibre is a made-up home broadband company. It started in Mumbai,
+Bengaluru and Pune in January 2023 and now sells fibre internet plans in
+more than 40 Indian cities. You will analyse 10,524 visits to its website
+from September to November 2026: bounce rate, session duration and pageviews
+per user cohort, conversion by traffic source, and the order funnel, to find
+the pages where visitors give up. You will finish with a one-page traffic
+summary or dashboard.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-web-metrics-guide.pdf
+    The ideas in plain words, the website and its order funnel, every
+    measure with its formula, two worked examples, Excel and Python steps
+    for each part of the task, two finished example charts, how to check
+    your work and common problems.
+- 2-traffic-workbook.xlsx
+    For Excel users: every visit with helper columns, plus sheets for
+    sources, the funnel by device and cohorts, each with example formulas
+    filled in.
+- 3-traffic-summary-template.docx
+    The layout of your traffic summary: headline numbers, sources, cohorts,
+    funnel by device, top drop-off pages, findings and actions.
+- 4-traffic-starter.ipynb
+    A Python notebook with the headline numbers, a split by device and the
+    desktop funnel worked out, plus cells for sources, cohorts, the full
+    funnel and exit pages.
+- zephyrlink_web_sessions.csv
+    The data: 10,524 sessions (visits) with source, device, pages, duration,
+    the furthest funnel step and any order.
+- zephyrlink_funnel_steps.csv
+    25,979 rows: every funnel step each session reached, with its time.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-web-metrics-guide.pdf: how the site works and how each measure is
+    defined.
+2.  Work out the headline numbers: sessions, users, bounce rate, session
+    duration (all and engaged), pages per session, conversion rate and
+    revenue.
+3.  Group users by the month of their first visit and compare pageviews per
+    user across the cohorts.
+4.  Compare the four traffic sources on bounce rate, conversion rate and
+    revenue per session.
+5.  Build the order funnel, then split it by device, and find the step with
+    the biggest drop-off.
+6.  List the top exit pages of visits that did not end in an order.
+7.  Make your charts and fill in 3-traffic-summary-template.docx (or build
+    an interactive dashboard).
+
+WHAT TO HAND IN
+---------------
+- Your traffic summary as a PDF, or a public dashboard link (Power BI,
+  Tableau Public or Looker Studio). If you used Python or Excel, add a link
+  to your notebook or workbook.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] Bounce rate and session duration follow the guide (bounces count as 0
+    seconds; engaged average shown).
+[ ] Pageviews per user are shown for each first-visit cohort.
+[ ] Sources are compared as rates, with the number of sessions.
+[ ] The funnel is split by device and you name the step with the biggest
+    drop-off.
+[ ] Your name and "Workora Data Analytics Task 3" are on the summary.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Google Analytics Help: dimensions and metrics
+    https://support.google.com/analytics/answer/9143382
+    How a widely used analytics tool defines sessions, engagement, bounce
+    rate and conversions.
+- pandas user guide
+    https://pandas.pydata.org/docs/user_guide/index.html
+    Reading CSV files, missing data, text cleaning, dates and grouping, with
+    examples.
+- Matplotlib: plot types and tutorials
+    https://matplotlib.org/stable/plot_types/index.html
+    Bar charts, box plots, line charts and heatmaps, with code you can copy.
+- Google Colab
+    https://colab.research.google.com/
+    Run Python notebooks in your browser for free. Upload the .ipynb file
+    and the data files.
+- Microsoft Excel help
+    https://support.microsoft.com/en-us/excel
+    Search for Remove Duplicates, TRIM, VLOOKUP, COUNTIFS and PivotTables.
+
+PLEASE NOTE
+-----------
+- Zephyrlink Fibre is a made-up company, and all the data in this kit is
+  made up for practice. City names and map positions are real; everything
+  measured about them is invented. Do not use the numbers for business
+  decisions.
+- The notebook runs in Google Colab or Jupyter. In Colab: File > Upload
+  notebook, then use the Files panel (the folder button in the left sidebar
+  of Colab) to upload both data files before you run the cells.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
