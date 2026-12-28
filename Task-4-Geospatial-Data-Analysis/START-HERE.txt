@@ -1,0 +1,104 @@
+WORKORA TASK KIT
+Data Analytics - Task 4 of 7: Geospatial Data Analysis
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+Zephyrlink Fibre is a made-up home broadband company. It started in Mumbai,
+Bengaluru and Pune in January 2023 and now sells fibre internet plans in
+more than 40 Indian cities. You will clean a file of its 211 sales
+territories (city and state names, PIN codes and coordinates), add up
+households, customers and revenue by region, state and city, map them, and
+recommend the three most promising areas where Zephyrlink has few or no
+customers today.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-geo-analysis-guide.pdf
+    The columns, how to clean location data (with PIN code zones), the
+    measures and regions, a transparent way to score underserved areas with
+    a worked example, how to make the maps, and an example map.
+- 2-spatial-report-template.docx
+    Your report section by section: cleaning, results by region, the map,
+    your scoring method and your top three areas.
+- 3-geo-starter.ipynb
+    A Python notebook that cleans the State column and adds up the regions
+    as worked examples, with checks for PIN codes and coordinates, a score
+    helper and a Folium map.
+- zephyrlink_territories.csv
+    The data: 217 rows (territories, with some copies) and 12 columns, with
+    real place names and positions and made-up numbers. It has location
+    problems to clean.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-geo-analysis-guide.pdf, especially "Clean the location data
+    first".
+2.  Clean city names, state names, PIN codes and coordinates, remove copies,
+    and note each fix.
+3.  Add up households, customers and revenue by region, state and city; work
+    out penetration and revenue per household from the totals.
+4.  Make a spatial scatter or a choropleth map (Folium, Tableau or Power BI)
+    with a legend and tooltips.
+5.  Score the areas as the guide shows (or with your own explained method)
+    and check the result with different weights.
+6.  Choose your top three underserved areas and fill in
+    2-spatial-report-template.docx.
+
+WHAT TO HAND IN
+---------------
+- Your spatial analysis report as a PDF, or a link to your notebook with the
+  interactive map (Colab or GitHub). A Tableau Public link is also fine.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] State and city names are official and consistent, so the map places
+    every row.
+[ ] Penetration is worked out from totals, not by averaging percentages.
+[ ] The map has a legend, tooltips (if interactive) and a title that states
+    the finding.
+[ ] Your score formula and weights are written down, with a reason.
+[ ] Your name and "Workora Data Analytics Task 4" are on the report.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Folium documentation
+    https://python-visualization.github.io/folium/latest/
+    Interactive maps in Python: markers, circles, tooltips and choropleths.
+- Tableau Public
+    https://public.tableau.com/
+    Free Tableau. Your workbook is published to a public link you can
+    submit.
+- Power BI documentation
+    https://learn.microsoft.com/en-us/power-bi/
+    Free desktop app: load CSV files, build relationships, measures, slicers
+    and maps.
+- India Post
+    https://www.indiapost.gov.in/
+    Official source for PIN codes: use it to check that a code belongs to
+    the right place.
+- Google Colab
+    https://colab.research.google.com/
+    Run Python notebooks in your browser for free. Upload the .ipynb file
+    and the data files.
+
+PLEASE NOTE
+-----------
+- Zephyrlink Fibre is a made-up company, and all the data in this kit is
+  made up for practice. City names and map positions are real; everything
+  measured about them is invented. Do not use the numbers for business
+  decisions.
+- The notebook runs in Google Colab or Jupyter. In Colab: File > Upload
+  notebook, then use the Files panel (the folder button in the left sidebar
+  of Colab) to upload the data file before you run the cells.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.

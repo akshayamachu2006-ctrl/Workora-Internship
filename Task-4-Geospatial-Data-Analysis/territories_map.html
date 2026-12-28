@@ -1,0 +1,3416 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f2f73e385a1507ae761ffda0adcf4d8a {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_f2f73e385a1507ae761ffda0adcf4d8a" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f2f73e385a1507ae761ffda0adcf4d8a = L.map(
+                "map_f2f73e385a1507ae761ffda0adcf4d8a",
+                {
+                    center: [22.5, 79.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_bad926543597fab7a9853f0ddd8a37b1 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u00a9 Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_bad926543597fab7a9853f0ddd8a37b1.addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            var circle_marker_7e73e8b53d484fdc827491ab41daf650 = L.circleMarker(
+                [19.0929, 72.9263],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.6591925128346, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_7e73e8b53d484fdc827491ab41daf650.bindTooltip(
+                `<div>
+                     Mumbai (T001): 1,147 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_02b9512956c6b42ddf03917cddc44b2e = L.circleMarker(
+                [19.0926, 72.9206],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.69922677330518, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_02b9512956c6b42ddf03917cddc44b2e.bindTooltip(
+                `<div>
+                     MUMBAI (T002): 1,158 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_46ef7b2a6740a11567eba604c0db19d8 = L.circleMarker(
+                [19.0771, 72.9124],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.068457101577723, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_46ef7b2a6740a11567eba604c0db19d8.bindTooltip(
+                `<div>
+                     Mumbai (T003): 841 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_928a3c8fbd7f9ba438417669e59b4726 = L.circleMarker(
+                [19.045, 72.8229],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.17196816392207, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_928a3c8fbd7f9ba438417669e59b4726.bindTooltip(
+                `<div>
+                     MUMBAI (T004): 1,048 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3734deeb2161e78747cff2917c45d0a8 = L.circleMarker(
+                [19.1138, 72.8841],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.763452258294706, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_3734deeb2161e78747cff2917c45d0a8.bindTooltip(
+                `<div>
+                     Mumbai (T005): 1,029 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d11279f297595101d064689b8a7ca947 = L.circleMarker(
+                [19.0351, 72.911],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.760707733967616, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_d11279f297595101d064689b8a7ca947.bindTooltip(
+                `<div>
+                     Mumbai (T006): 851 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e434806119f2fa18c2f3523e6268ef24 = L.circleMarker(
+                [28.6535, 77.1109],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.96419413859206, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_e434806119f2fa18c2f3523e6268ef24.bindTooltip(
+                `<div>
+                     Delhi (T007): 638 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_61f4c8030c2e2a71301c92c1b9dcc5aa = L.circleMarker(
+                [28.7582, 77.1487],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.74807673338695, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_61f4c8030c2e2a71301c92c1b9dcc5aa.bindTooltip(
+                `<div>
+                     Delhi (T009): 992 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_be99c6cca9b879f93781dc8e3b757c2e = L.circleMarker(
+                [28.7072, 77.0942],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.85393322486001, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_be99c6cca9b879f93781dc8e3b757c2e.bindTooltip(
+                `<div>
+                     Delhi (T010): 1,360 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_05fa37ff915e95767b29ba31df3813c8 = L.circleMarker(
+                [28.6885, 77.1101],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.014050162059132, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_05fa37ff915e95767b29ba31df3813c8.bindTooltip(
+                `<div>
+                     Delhi (T011): 868 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cb7ac25b3c2138ec95513625230e69d8 = L.circleMarker(
+                [28.7144, 77.0431],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.182297965730655, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_cb7ac25b3c2138ec95513625230e69d8.bindTooltip(
+                `<div>
+                     Delhi (T012): 1,001 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f6f0dc6d724f7f5128d7ba88e7c85680 = L.circleMarker(
+                [12.9534, 77.5752],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.800735254367722, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_f6f0dc6d724f7f5128d7ba88e7c85680.bindTooltip(
+                `<div>
+                     Bengaluru (T013): 582 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_95b6085db4aa2d11a6ba7b4d5760027c = L.circleMarker(
+                [13.018, 77.5773],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.673417183188162, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_95b6085db4aa2d11a6ba7b4d5760027c.bindTooltip(
+                `<div>
+                     Bengaluru (T014): 1,303 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_45dded4c19e95ac6020caec68aa91715 = L.circleMarker(
+                [12.9567, 77.6415],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.442452250383178, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_45dded4c19e95ac6020caec68aa91715.bindTooltip(
+                `<div>
+                     Bengaluru (T015): 834 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_06191b559b3ef4fcf19bd0fdd9f80895 = L.circleMarker(
+                [13.0222, 77.5775],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.43795528703119, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_06191b559b3ef4fcf19bd0fdd9f80895.bindTooltip(
+                `<div>
+                     Bengaluru (T016): 1,123 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d8266357aa57ef70767060bb5b1521e6 = L.circleMarker(
+                [13.0242, 77.5381],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.148770409186143, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_d8266357aa57ef70767060bb5b1521e6.bindTooltip(
+                `<div>
+                     Bengaluru (T017): 1,268 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_308e82fa5ed1e5dc92dbff4e9ed31843 = L.circleMarker(
+                [12.9697, 77.5421],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.165891430938652, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_308e82fa5ed1e5dc92dbff4e9ed31843.bindTooltip(
+                `<div>
+                     Bengaluru (T018): 735 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7fa042b6e2d0d52f3ebba336284ac368 = L.circleMarker(
+                [17.373, 78.453],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.207634840916957, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_7fa042b6e2d0d52f3ebba336284ac368.bindTooltip(
+                `<div>
+                     HYDERABAD (T019): 730 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0e349ede153588b80f7abd2b56eb9c93 = L.circleMarker(
+                [17.3601, 78.4781],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.762087348130012, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_0e349ede153588b80f7abd2b56eb9c93.bindTooltip(
+                `<div>
+                     Hyderabad (T020): 909 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_de60e4de5279ccf820781551c3067b38 = L.circleMarker(
+                [17.4424, 78.4901],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.216832427683602, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_de60e4de5279ccf820781551c3067b38.bindTooltip(
+                `<div>
+                     Hyderabad (T022): 1,373 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_95c5f79f764b5092b0ddb7ffb57ddd3b = L.circleMarker(
+                [17.3409, 78.5131],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.862943974709396, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_95c5f79f764b5092b0ddb7ffb57ddd3b.bindTooltip(
+                `<div>
+                     Hyderabad (T023): 539 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4637eb52b0ed622c2806af5e19e12943 = L.circleMarker(
+                [17.4283, 78.5106],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.754031209635412, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_4637eb52b0ed622c2806af5e19e12943.bindTooltip(
+                `<div>
+                     Hyderabad (T024): 993 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5b6f253034ff09a77f16ac60ffd9b775 = L.circleMarker(
+                [13.0922, 80.2619],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.427353817482402, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_5b6f253034ff09a77f16ac60ffd9b775.bindTooltip(
+                `<div>
+                     Chennai (T025): 738 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0db1c46f33d965ae57ee31195ee0af6b = L.circleMarker(
+                [13.1118, 80.2189],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.67987603226405, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_0db1c46f33d965ae57ee31195ee0af6b.bindTooltip(
+                `<div>
+                     Chennai (T026): 1,403 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_23b3ef866ff1516f25da6c01c7ea3339 = L.circleMarker(
+                [13.0646, 80.2205],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.795218907437787, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_23b3ef866ff1516f25da6c01c7ea3339.bindTooltip(
+                `<div>
+                     Chennai (T027): 616 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9e4eadbe75b63b39d0f2a75d5b0c3980 = L.circleMarker(
+                [13.0513, 80.2538],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.148770409186143, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_9e4eadbe75b63b39d0f2a75d5b0c3980.bindTooltip(
+                `<div>
+                     Chennai (T028): 1,194 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_896fdf68cfa6d6f7caf5d33b518d2a22 = L.circleMarker(
+                [13.0443, 80.3093],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.919911615668448, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_896fdf68cfa6d6f7caf5d33b518d2a22.bindTooltip(
+                `<div>
+                     CHENNAI (T029): 621 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_abc3d2bc27c1cd42a9b089a9b63a57e7 = L.circleMarker(
+                [13.1086, 80.27],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.461765163012661, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_abc3d2bc27c1cd42a9b089a9b63a57e7.bindTooltip(
+                `<div>
+                     Chennai (T030): 1,334 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7076cab6941bd84ad44cb52d5c96b6e8 = L.circleMarker(
+                [22.5773, 88.3647],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.6599608354090165, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_7076cab6941bd84ad44cb52d5c96b6e8.bindTooltip(
+                `<div>
+                     Kolkata (T031): 600 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b1645830386b67b8ff838b567aa7645d = L.circleMarker(
+                [22.5456, 88.3519],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.416740412690583, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_b1645830386b67b8ff838b567aa7645d.bindTooltip(
+                `<div>
+                     Kolkata (T032): 680 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_61647c0b16f168c91dfb86936d026d6b = L.circleMarker(
+                [22.6281, 88.3767],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.560081775310328, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_61647c0b16f168c91dfb86936d026d6b.bindTooltip(
+                `<div>
+                     Calcutta (T033): 724 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a40ca0bcc79f17edceef37cacb3ec5cd = L.circleMarker(
+                [22.5826, 88.3156],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.996874389409903, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_a40ca0bcc79f17edceef37cacb3ec5cd.bindTooltip(
+                `<div>
+                     Calcutta (T034): 702 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ad45e46ac826e1a4b6a0936464ca3129 = L.circleMarker(
+                [22.5454, 88.3924],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.208227579691002, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_ad45e46ac826e1a4b6a0936464ca3129.bindTooltip(
+                `<div>
+                     Kolkata (T035): 871 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dd60b6c31301db347247b88e2871c604 = L.circleMarker(
+                [22.5222, 88.3263],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.247413331665305, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_dd60b6c31301db347247b88e2871c604.bindTooltip(
+                `<div>
+                     Kolkata (T036): 646 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b0d01d6e2d6e6586ab3837d7e831b540 = L.circleMarker(
+                [18.5053, 73.8375],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.447221813845593, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_b0d01d6e2d6e6586ab3837d7e831b540.bindTooltip(
+                `<div>
+                     Pune (T037): 1,478 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2ef7221f28dc9837dc16857ecf3a824d = L.circleMarker(
+                [18.533, 73.8324],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.574628703771558, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_2ef7221f28dc9837dc16857ecf3a824d.bindTooltip(
+                `<div>
+                     Pune (T038): 1,086 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7090a9be3698738959bae84df0377d26 = L.circleMarker(
+                [18.5171, 73.8073],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.607562027351469, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_7090a9be3698738959bae84df0377d26.bindTooltip(
+                `<div>
+                     Pune (T039): 809 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b9aae50fd149cd0eab571da4a19702b9 = L.circleMarker(
+                [18.558, 73.857],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.50499833444352, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_b9aae50fd149cd0eab571da4a19702b9.bindTooltip(
+                `<div>
+                     PUNE (T040): 802 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bbe70b340cf864eeafad82ce60b1fdea = L.circleMarker(
+                [18.4666, 73.8139],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.042076846188428, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_bbe70b340cf864eeafad82ce60b1fdea.bindTooltip(
+                `<div>
+                     Pune (T041): 695 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ded8212fb447f601d947cdc1d2f130d1 = L.circleMarker(
+                [18.4676, 73.8946],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.468368391650168, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_ded8212fb447f601d947cdc1d2f130d1.bindTooltip(
+                `<div>
+                     Pune   (T042): 1,153 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c407b38b7e736604328220f56018046c = L.circleMarker(
+                [22.9747, 72.5278],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.59796487548071, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_c407b38b7e736604328220f56018046c.bindTooltip(
+                `<div>
+                     Ahmedabad (T043): 717 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c190f8a49ae3097dd0a2095be8407052 = L.circleMarker(
+                [22.9682, 72.6017],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.916754385478938, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_c190f8a49ae3097dd0a2095be8407052.bindTooltip(
+                `<div>
+                     Ahmedabad (T044): 1,036 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0a135d61bbcbb4802c76a709b5d09fe2 = L.circleMarker(
+                [22.9702, 72.5842],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.06228448019593, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_0a135d61bbcbb4802c76a709b5d09fe2.bindTooltip(
+                `<div>
+                     Ahmedabad (T045): 1,046 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5114b5def69e46982eda71be768c2e0f = L.circleMarker(
+                [22.976, 72.584],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.918333157931662, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_5114b5def69e46982eda71be768c2e0f.bindTooltip(
+                `<div>
+                     Ahmedabad (T046): 810 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d5fef0acbf545679e9d2d59534af63c0 = L.circleMarker(
+                [23.0401, 72.5974],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.016651263079881, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_d5fef0acbf545679e9d2d59534af63c0.bindTooltip(
+                `<div>
+                     Ahmedabad (T047): 825 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fff16c7cdcab637777c960a42beba016 = L.circleMarker(
+                [22.9954, 72.5844],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.242237223399963, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_fff16c7cdcab637777c960a42beba016.bindTooltip(
+                `<div>
+                     Ahmedabad (T048): 698 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a89af8b13c859613649cb09e6a8abde5 = L.circleMarker(
+                [26.9078, 75.7667],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.3006848993775915, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_a89af8b13c859613649cb09e6a8abde5.bindTooltip(
+                `<div>
+                     Jaipur (T049): 786 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f3caf9ee6d12f7bbf080b44ff5e348d7 = L.circleMarker(
+                [26.883, 75.8088],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.148426400264607, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_f3caf9ee6d12f7bbf080b44ff5e348d7.bindTooltip(
+                `<div>
+                     Jaipur (T050): 667 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d6ab4cae46c377153daf8134410bb901 = L.circleMarker(
+                [26.8806, 75.8375],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.969576744681129, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_d6ab4cae46c377153daf8134410bb901.bindTooltip(
+                `<div>
+                     Jaipur (T051): 854 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a2ed1cd4dcfe7e087d0e9b9de4350b65 = L.circleMarker(
+                [26.8527, 75.8397],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.392563831310488, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_a2ed1cd4dcfe7e087d0e9b9de4350b65.bindTooltip(
+                `<div>
+                     Jaipur (T052): 628 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b62e6c4b09535d77a8a4e415df6621f9 = L.circleMarker(
+                [21.1658, 72.884],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.730527468185536, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_b62e6c4b09535d77a8a4e415df6621f9.bindTooltip(
+                `<div>
+                     Surat (T053): 569 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f3ff3c46c3a1a7f08ca9eebe4f6f45f4 = L.circleMarker(
+                [21.1774, 72.856],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.866585760041158, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_f3ff3c46c3a1a7f08ca9eebe4f6f45f4.bindTooltip(
+                `<div>
+                     Surat (T054): 746 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6f3ee78f8bbc3d10d145739c458e559b = L.circleMarker(
+                [21.2253, 72.8419],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.40138871032256, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_6f3ee78f8bbc3d10d145739c458e559b.bindTooltip(
+                `<div>
+                     Surat (T055): 549 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6a578e42ae9ad8d330b38609c4e22036 = L.circleMarker(
+                [21.2293, 72.83],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.196152422706632, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_6a578e42ae9ad8d330b38609c4e22036.bindTooltip(
+                `<div>
+                     Surat (T056): 389 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_26309ab3681bda6a703e4a1cb1895089 = L.circleMarker(
+                [26.9039, 80.9502],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.872044819411468, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_26309ab3681bda6a703e4a1cb1895089.bindTooltip(
+                `<div>
+                     Lucknow (T057): 608 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7c95924c38be21e8ad6268ef7adc5f88 = L.circleMarker(
+                [26.809, 80.9769],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.4198708471697, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_7c95924c38be21e8ad6268ef7adc5f88.bindTooltip(
+                `<div>
+                     Lucknow (T058): 435 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f8605eeb78e42ecd870f68d4f7a79a29 = L.circleMarker(
+                [26.8251, 80.9655],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.422176684690384, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_f8605eeb78e42ecd870f68d4f7a79a29.bindTooltip(
+                `<div>
+                     Lucknow (T059): 414 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eaddf05dafd5278458bdf676d3392746 = L.circleMarker(
+                [26.8033, 80.8902],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.855654600401044, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_eaddf05dafd5278458bdf676d3392746.bindTooltip(
+                `<div>
+                     Lucknow (T060): 357 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8dfc46f0c5cca5fcbfd74fffd5665b11 = L.circleMarker(
+                [26.4123, 80.3305],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.3595708783446465, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_8dfc46f0c5cca5fcbfd74fffd5665b11.bindTooltip(
+                `<div>
+                     Kanpur (T061): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_df320c637766d64d7053afaa34f6563f = L.circleMarker(
+                [26.469, 80.3667],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.29285308902091, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_df320c637766d64d7053afaa34f6563f.bindTooltip(
+                `<div>
+                     Kanpur (T062): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_780d841b4b525ba5511a11a8de493cf7 = L.circleMarker(
+                [26.4117, 80.3834],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.902897942168926, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_780d841b4b525ba5511a11a8de493cf7.bindTooltip(
+                `<div>
+                     Kanpur (T063): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b526b21c6bace56a8aa6e14c567ab862 = L.circleMarker(
+                [26.4629, 80.3748],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.28441103624614, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_b526b21c6bace56a8aa6e14c567ab862.bindTooltip(
+                `<div>
+                     Kanpur (T064): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a858cfe97d95dd77fc9805ea06e78018 = L.circleMarker(
+                [21.1209, 79.118],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.214568594171102, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_a858cfe97d95dd77fc9805ea06e78018.bindTooltip(
+                `<div>
+                     Nagpur   (T065): 441 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_af25d92de11d3c2bfeb637a35eb85eac = L.circleMarker(
+                [21.1373, 79.1154],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.2701992372205435, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_af25d92de11d3c2bfeb637a35eb85eac.bindTooltip(
+                `<div>
+                     Nagpur (T066): 415 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_92949195abfbdf2b016ab1ac78a9c22f = L.circleMarker(
+                [21.1264, 79.1435],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.14052526498995, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_92949195abfbdf2b016ab1ac78a9c22f.bindTooltip(
+                `<div>
+                     Nagpur (T067): 472 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e2600e5afdcdf5675de9f3decd74ac3d = L.circleMarker(
+                [21.1758, 79.0395],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.2405110316883015, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_e2600e5afdcdf5675de9f3decd74ac3d.bindTooltip(
+                `<div>
+                     Nagpur (T068): 557 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f5eb75b8e8cb960b85022629552f5bdd = L.circleMarker(
+                [22.6607, 75.9128],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.911852501542981, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_f5eb75b8e8cb960b85022629552f5bdd.bindTooltip(
+                `<div>
+                     Indore (T069): 438 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_63210f04d382d45959bf98b08b6f223c = L.circleMarker(
+                [22.7552, 75.8038],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.090486584149215, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_63210f04d382d45959bf98b08b6f223c.bindTooltip(
+                `<div>
+                     Indore (T070): 597 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ffcbd57a632f4121e5af5522e023a447 = L.circleMarker(
+                [22.6817, 75.8039],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.40117176773128, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_ffcbd57a632f4121e5af5522e023a447.bindTooltip(
+                `<div>
+                     Indore (T071): 414 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9eacad4a20536d273a79291e94622a10 = L.circleMarker(
+                [22.7086, 75.8404],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.517284710675145, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_9eacad4a20536d273a79291e94622a10.bindTooltip(
+                `<div>
+                     Indore (T072): 434 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6601e874b818e59d156296471d83a312 = L.circleMarker(
+                [19.2236, 72.9923],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.947221442385614, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_6601e874b818e59d156296471d83a312.bindTooltip(
+                `<div>
+                     Thane (T073): 338 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5ba5dbf7c2ab8d0fa7a0569130865f56 = L.circleMarker(
+                [19.1637, 73.0287],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.040951640225915, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_5ba5dbf7c2ab8d0fa7a0569130865f56.bindTooltip(
+                `<div>
+                     Thane (T074): 905 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5b364d31086c8af3850ba2c2996cf564 = L.circleMarker(
+                [19.1947, 73.0184],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.3569694847810805, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_5b364d31086c8af3850ba2c2996cf564.bindTooltip(
+                `<div>
+                     Thane (T075): 444 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cbf358d70b5894819f2c1da982f3a1e7 = L.circleMarker(
+                [19.2601, 73.0095],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.676706791793989, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_cbf358d70b5894819f2c1da982f3a1e7.bindTooltip(
+                `<div>
+                     Thane (T076): 442 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_52b371b00bcac20ccf01a1e88d4fab09 = L.circleMarker(
+                [23.2284, 77.3964],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.354904294196116, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_52b371b00bcac20ccf01a1e88d4fab09.bindTooltip(
+                `<div>
+                     Bhopal (T077): 367 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3455c81ea2a8cf679d053aeac7d0a2f8 = L.circleMarker(
+                [23.2508, 77.3767],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.557438524302, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_3455c81ea2a8cf679d053aeac7d0a2f8.bindTooltip(
+                `<div>
+                     Bhopal (T078): 504 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8b47897fb3ca7fb74a7df61283b9502b = L.circleMarker(
+                [23.201, 77.4306],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.292119033586876, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_8b47897fb3ca7fb74a7df61283b9502b.bindTooltip(
+                `<div>
+                     Bhopal (T079): 733 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_61223ed736577206240c1e16767c13b1 = L.circleMarker(
+                [23.2149, 77.3739],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.642665127793212, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_61223ed736577206240c1e16767c13b1.bindTooltip(
+                `<div>
+                     Bhopal (T080): 576 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bbb1dd6ad8f31e4bfd5c0e1e74149681 = L.circleMarker(
+                [17.7049, 83.227],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.234981956669963, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_bbb1dd6ad8f31e4bfd5c0e1e74149681.bindTooltip(
+                `<div>
+                     Visakhapatnam (T081): 334 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_587ba4458d938f0d9b14369a9825f2ef = L.circleMarker(
+                [17.6636, 83.1902],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.004997502496879, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_587ba4458d938f0d9b14369a9825f2ef.bindTooltip(
+                `<div>
+                     Visakhapatnam (T082): 213 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0ca97dba2a108fc2f1cac2693ccaf926 = L.circleMarker(
+                [17.7398, 83.2293],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.286775955154521, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_0ca97dba2a108fc2f1cac2693ccaf926.bindTooltip(
+                `<div>
+                     Visakhapatnam (T083): 89 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_32b11fdf606e797f780995fe0e2ea54d = L.circleMarker(
+                [17.6966, 83.1756],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.018720794321664, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_32b11fdf606e797f780995fe0e2ea54d.bindTooltip(
+                `<div>
+                     Visakhapatnam (T084): 346 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5ca6ab0794da2e1738b2a179df99f1c1 = L.circleMarker(
+                [25.5358, 85.1132],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.591661399070799, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_5ca6ab0794da2e1738b2a179df99f1c1.bindTooltip(
+                `<div>
+                     Patna (T085): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e18a3bc3fc326e4f1d55f8192ab9a006 = L.circleMarker(
+                [25.5447, 85.1568],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.093028803476971, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_e18a3bc3fc326e4f1d55f8192ab9a006.bindTooltip(
+                `<div>
+                     Patna (T086): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ac7008d20c5b85b9c07a383b76d59479 = L.circleMarker(
+                [25.5532, 85.1191],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.839938016132025, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_ac7008d20c5b85b9c07a383b76d59479.bindTooltip(
+                `<div>
+                     Patna (T088): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_478a257d384cb8025db7dbea3cc66a79 = L.circleMarker(
+                [22.314, 73.1882],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.186520991955976, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_478a257d384cb8025db7dbea3cc66a79.bindTooltip(
+                `<div>
+                     Vadodara (T089): 258 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0109e08388f3c752a58dce41e8f53d7b = L.circleMarker(
+                [22.3358, 73.2008],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.901530373260988, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_0109e08388f3c752a58dce41e8f53d7b.bindTooltip(
+                `<div>
+                     VADODARA (T090): 232 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ea5d203420ad928cb73276725181113f = L.circleMarker(
+                [22.3322, 73.1373],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.8554093545240855, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_ea5d203420ad928cb73276725181113f.bindTooltip(
+                `<div>
+                     Vadodara (T091): 225 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0584dafc4ae84e7fc57500b57ac328fa = L.circleMarker(
+                [22.2651, 73.1416],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.119640512317697, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_0584dafc4ae84e7fc57500b57ac328fa.bindTooltip(
+                `<div>
+                     Vadodara (T092): 363 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b986a489bf0079261e407fc735fae28c = L.circleMarker(
+                [28.7136, 77.4972],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.322909257938405, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_b986a489bf0079261e407fc735fae28c.bindTooltip(
+                `<div>
+                     Ghaziabad (T093): 607 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7d00306e51c0183fdcabd6e1155d8272 = L.circleMarker(
+                [28.6813, 77.4334],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.486524493131896, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_7d00306e51c0183fdcabd6e1155d8272.bindTooltip(
+                `<div>
+                     Ghaziabad (T094): 595 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_198a94b56de2154c1c265813283ebeda = L.circleMarker(
+                [28.6411, 77.4017],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.012487006222965, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_198a94b56de2154c1c265813283ebeda.bindTooltip(
+                `<div>
+                     GHAZIABAD (T095): 513 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_212af0bd968c0da57947b35915ac2ede = L.circleMarker(
+                [28.6605, 77.42],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.852834223420372, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_212af0bd968c0da57947b35915ac2ede.bindTooltip(
+                `<div>
+                     Ghaziabad (T096): 311 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1f640ae16060abdf51483265eff67fd9 = L.circleMarker(
+                [30.8568, 75.8567],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.833095233235953, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_1f640ae16060abdf51483265eff67fd9.bindTooltip(
+                `<div>
+                     Ludhiana (T097): 358 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a20516592ab16db819a57bb655aa2e80 = L.circleMarker(
+                [30.9221, 75.8341],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.191338940966964, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_a20516592ab16db819a57bb655aa2e80.bindTooltip(
+                `<div>
+                     Ludhiana (T098): 103 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e7bd97ed89a05a039feb3adcdd9479bd = L.circleMarker(
+                [30.8819, 75.8846],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.7767986542319525, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_e7bd97ed89a05a039feb3adcdd9479bd.bindTooltip(
+                `<div>
+                     Ludhiana (T099): 376 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_238248d75d381ac805dc8b04ad949dfa = L.circleMarker(
+                [30.9454, 75.8509],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.389805191284746, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_238248d75d381ac805dc8b04ad949dfa.bindTooltip(
+                `<div>
+                     Ludhiana (T100): 254 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_01781c60fdee6b11b1678f9d0b32005d = L.circleMarker(
+                [27.1276, 78.0134],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.236888389110465, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_01781c60fdee6b11b1678f9d0b32005d.bindTooltip(
+                `<div>
+                     Agra (T101): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_79cdb38b7a249c2e47fe64bf44568752 = L.circleMarker(
+                [27.2263, 78.0133],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.682413907377263, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_79cdb38b7a249c2e47fe64bf44568752.bindTooltip(
+                `<div>
+                     Agra (T102): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_479df47c4e99990c039d12201ec972ac = L.circleMarker(
+                [19.9783, 73.828],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_479df47c4e99990c039d12201ec972ac.bindTooltip(
+                `<div>
+                     Nashik (T103): 144 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_68c9221667a37a38e1d7345540a5985c = L.circleMarker(
+                [19.9718, 73.788],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.046603514059662, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_68c9221667a37a38e1d7345540a5985c.bindTooltip(
+                `<div>
+                     Nashik (T104): 154 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2f620a195ef716b5c5130feb1041cc41 = L.circleMarker(
+                [28.4554, 77.3453],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.596194077712559, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_2f620a195ef716b5c5130feb1041cc41.bindTooltip(
+                `<div>
+                     Faridabad   (T105): 151 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fd35ee933ff6eecfc1c6654dc6c939b8 = L.circleMarker(
+                [28.4, 77.269],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.341658669218482, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_fd35ee933ff6eecfc1c6654dc6c939b8.bindTooltip(
+                `<div>
+                     Faridabad (T106): 319 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a96a4026b79659d1374eac82175eff76 = L.circleMarker(
+                [28.9974, 77.7244],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.590751572455212, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_a96a4026b79659d1374eac82175eff76.bindTooltip(
+                `<div>
+                     MEERUT (T107): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eb18854058b37f24d0221ff3521f9b72 = L.circleMarker(
+                [29.0232, 77.693],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.356030302924901, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_eb18854058b37f24d0221ff3521f9b72.bindTooltip(
+                `<div>
+                     Meerut (T108): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bea368c3b341c1002aa620e41da122cf = L.circleMarker(
+                [22.3244, 70.748],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.878524367060187, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_bea368c3b341c1002aa620e41da122cf.bindTooltip(
+                `<div>
+                     Rajkot (T109): 253 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fc4259f6a9722776cf63eb696979372f = L.circleMarker(
+                [22.2958, 70.7591],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.404543109109048, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_fc4259f6a9722776cf63eb696979372f.bindTooltip(
+                `<div>
+                     Rajkot (T110): 350 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2410476fe929429e303c77aa0cfcb537 = L.circleMarker(
+                [25.2652, 82.9831],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.650268809434569, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_2410476fe929429e303c77aa0cfcb537.bindTooltip(
+                `<div>
+                     Varanasi (T111): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_71d6aaddb46d0f3f908bc4cedd5356d2 = L.circleMarker(
+                [25.3447, 83.0234],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.282045058497703, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_71d6aaddb46d0f3f908bc4cedd5356d2.bindTooltip(
+                `<div>
+                     Varanasi (T112): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_af6dca5c5e1d56f8f2ff5bf2b30b492f = L.circleMarker(
+                [34.0507, 74.8458],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.957317823178175, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_af6dca5c5e1d56f8f2ff5bf2b30b492f.bindTooltip(
+                `<div>
+                     Srinagar (T113): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6a1b36e05e82adc67390dd77fd658fa9 = L.circleMarker(
+                [34.0364, 74.8406],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.788005847949645, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_6a1b36e05e82adc67390dd77fd658fa9.bindTooltip(
+                `<div>
+                     SRINAGAR (T114): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7d7836ef6710092a5bdbf249d18cbb58 = L.circleMarker(
+                [23.793, 86.3834],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.162363799656123, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_7d7836ef6710092a5bdbf249d18cbb58.bindTooltip(
+                `<div>
+                     Dhanbad (T115): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fd41fb8b19b5cf9a72e635dd64f0f070 = L.circleMarker(
+                [23.8115, 86.3958],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.364630568559039, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_fd41fb8b19b5cf9a72e635dd64f0f070.bindTooltip(
+                `<div>
+                     Dhanbad (T116): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e6f5662f95d4c2bf2a9afa21bc6b4592 = L.circleMarker(
+                [31.649, 74.8595],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.042320894191484, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_e6f5662f95d4c2bf2a9afa21bc6b4592.bindTooltip(
+                `<div>
+                     Amritsar (T117): 194 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5bf31cb8b701be932a06c742e92a6a9b = L.circleMarker(
+                [31.6444, 74.8405],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.089621009335707, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_5bf31cb8b701be932a06c742e92a6a9b.bindTooltip(
+                `<div>
+                     Amritsar (T118): 197 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d307ee316557e2c8994b2430a68101d6 = L.circleMarker(
+                [25.4402, 81.8678],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.63318042491699, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_d307ee316557e2c8994b2430a68101d6.bindTooltip(
+                `<div>
+                     Prayagraj (T119): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_de0360d3b1bc0f810be6432113175377 = L.circleMarker(
+                [25.4622, 81.8685],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.681032463861192, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_de0360d3b1bc0f810be6432113175377.bindTooltip(
+                `<div>
+                     Prayagraj (T120): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1026ef76acf0d383028956ee17f5a775 = L.circleMarker(
+                [23.3855, 85.324],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.406015168310204, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_1026ef76acf0d383028956ee17f5a775.bindTooltip(
+                `<div>
+                     Ranchi (T121): 354 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a12d69a19cf6e7074a13c5b21fa2f349 = L.circleMarker(
+                [23.3278, 85.2561],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.096567472328803, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_a12d69a19cf6e7074a13c5b21fa2f349.bindTooltip(
+                `<div>
+                     Ranchi (T122): 272 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_378a7ba66043017aadcfac0b75117f3d = L.circleMarker(
+                [10.9656, 76.9134],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.3304818142065615, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_378a7ba66043017aadcfac0b75117f3d.bindTooltip(
+                `<div>
+                     Coimbatore (T123): 491 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0caddb6c5ad8343a53178d8a2cb9c147 = L.circleMarker(
+                [10.9615, 76.9761],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.815423684555495, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_0caddb6c5ad8343a53178d8a2cb9c147.bindTooltip(
+                `<div>
+                     Coimbatore (T124): 716 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7117ec3490d6f21302c54aa7128c0ece = L.circleMarker(
+                [11.0103, 77.0106],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.191338940966964, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_7117ec3490d6f21302c54aa7128c0ece.bindTooltip(
+                `<div>
+                     Coimbatore (T125): 255 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_75a80a2be7cfd1883e6ae6a282d23e02 = L.circleMarker(
+                [10.9838, 76.9683],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.093028803476971, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_75a80a2be7cfd1883e6ae6a282d23e02.bindTooltip(
+                `<div>
+                     Coimbatore (T126): 483 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e45b2cc188058d6ef8810f1dbb4dc774 = L.circleMarker(
+                [23.1286, 80.0206],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.455333881989093, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_e45b2cc188058d6ef8810f1dbb4dc774.bindTooltip(
+                `<div>
+                     Jabalpur (T127): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_33998cb751aa20206f58a6d6f435d101 = L.circleMarker(
+                [23.1586, 80.0328],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.257346591481601, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_33998cb751aa20206f58a6d6f435d101.bindTooltip(
+                `<div>
+                     Jabalpur (T128): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_32139119253ef57ebfbfa4e29bd6a296 = L.circleMarker(
+                [26.2736, 78.2046],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.286607049870562, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_32139119253ef57ebfbfa4e29bd6a296.bindTooltip(
+                `<div>
+                     Gwalior (T129): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_77a0e74b47e1e4d046f2175d4305a06c = L.circleMarker(
+                [26.1602, 78.136],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.1937462394691565, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_77a0e74b47e1e4d046f2175d4305a06c.bindTooltip(
+                `<div>
+                     Gwalior (T130): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_07eaeafafba3cc39d45a0cce6dfd6e9b = L.circleMarker(
+                [16.4661, 80.6977],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.794733192202055, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_07eaeafafba3cc39d45a0cce6dfd6e9b.bindTooltip(
+                `<div>
+                     Vijayawada (T131): 98 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_af6531481b93019be873f5c2872e964c = L.circleMarker(
+                [16.5303, 80.6971],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.5425979167836705, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_af6531481b93019be873f5c2872e964c.bindTooltip(
+                `<div>
+                     Vijayawada (T132): 184 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eb3f171432586aae78e7016d6d7d348b = L.circleMarker(
+                [26.2592, 72.9874],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.695742752749559, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_eb3f171432586aae78e7016d6d7d348b.bindTooltip(
+                `<div>
+                     Jodhpur (T133): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ba34a075fb393c3f56d35cd4ee1a899f = L.circleMarker(
+                [26.1947, 73.0411],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.626292872893749, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_ba34a075fb393c3f56d35cd4ee1a899f.bindTooltip(
+                `<div>
+                     Jodhpur (T134): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_893da9dc41bdd060df9df3043b1ac601 = L.circleMarker(
+                [9.984, 78.0905],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.183300132670378, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_893da9dc41bdd060df9df3043b1ac601.bindTooltip(
+                `<div>
+                     Madurai (T135): 82 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8c76e122c59a1a0027bec37afc99cdc7 = L.circleMarker(
+                [9.8707, 78.1372],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.147288270665544, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_8c76e122c59a1a0027bec37afc99cdc7.bindTooltip(
+                `<div>
+                     MADURAI (T136): 253 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bbed342651815e3121075dd4606f974a = L.circleMarker(
+                [21.2576, 81.6859],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.8987177379235853, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_bbed342651815e3121075dd4606f974a.bindTooltip(
+                `<div>
+                     Raipur (T137): 211 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_68f0d41e2affefa90923136428c2c808 = L.circleMarker(
+                [21.2829, 81.6328],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.33589667773576, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_68f0d41e2affefa90923136428c2c808.bindTooltip(
+                `<div>
+                     Raipur (T138): 269 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_082e94128e063ffc3900b49c116b4429 = L.circleMarker(
+                [25.2109, 75.8316],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.655641738793912, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_082e94128e063ffc3900b49c116b4429.bindTooltip(
+                `<div>
+                     Kota (T139): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c1eccaff58ab30cba22312316774ec79 = L.circleMarker(
+                [25.2174, 75.914],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.458937625582473, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_c1eccaff58ab30cba22312316774ec79.bindTooltip(
+                `<div>
+                     Kota (T140): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_49db6d5a4a2296640323197f5a32f812 = L.circleMarker(
+                [26.1202, 91.7797],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.248809388804284, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_49db6d5a4a2296640323197f5a32f812.bindTooltip(
+                `<div>
+                     Guwahati (T141): 347 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1fd44f178bd96198fb9ae857e49fbfcc = L.circleMarker(
+                [26.1892, 91.7098],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.0816664705420855, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_1fd44f178bd96198fb9ae857e49fbfcc.bindTooltip(
+                `<div>
+                     Guwahati (T142): 612 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fa33e2fd4a500b9c4b54841222edef28 = L.circleMarker(
+                [26.1423, 91.6967],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.0551399702628155, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_fa33e2fd4a500b9c4b54841222edef28.bindTooltip(
+                `<div>
+                     Guwahati (T143): 792 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_297a036b06edc32e2481839d00d7d697 = L.circleMarker(
+                [26.2006, 91.6863],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.787918451395113, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_297a036b06edc32e2481839d00d7d697.bindTooltip(
+                `<div>
+                     Guwahati (T144): 119 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4106c4187a8a7c02ffd461d71367980f = L.circleMarker(
+                [30.6751, 76.7743],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.108093977994382, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_4106c4187a8a7c02ffd461d71367980f.bindTooltip(
+                `<div>
+                     Chandigarh (T145): 699 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0fe50b956918ee7ab6c449ecb61f20e3 = L.circleMarker(
+                [30.7578, 76.8089],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.108093977994382, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_0fe50b956918ee7ab6c449ecb61f20e3.bindTooltip(
+                `<div>
+                     Chandigarh (T146): 520 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ee3256e4fa377ca5220884357d9ef55d = L.circleMarker(
+                [30.7744, 76.7324],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.738031021177909, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_ee3256e4fa377ca5220884357d9ef55d.bindTooltip(
+                `<div>
+                     Chandigarh (T147): 255 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c0fe1d87349622667e9d6c7e13d2c499 = L.circleMarker(
+                [30.7107, 76.7294],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.290404652692469, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_c0fe1d87349622667e9d6c7e13d2c499.bindTooltip(
+                `<div>
+                     Chandigarh (T148): 692 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_50fec2833c559950105c311803db4cff = L.circleMarker(
+                [12.3214, 76.6402],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.8177218337642147, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_50fec2833c559950105c311803db4cff.bindTooltip(
+                `<div>
+                     Mysuru (T149): 153 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_75e752832e18ec8fb690560e1703a28e = L.circleMarker(
+                [12.3332, 76.5855],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.811444689487764, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_75e752832e18ec8fb690560e1703a28e.bindTooltip(
+                `<div>
+                     Mysuru (T150): 294 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ab6073bab068611543ce7469ee2c591e = L.circleMarker(
+                [8.5243, 76.8927],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.5106979363083917, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_ab6073bab068611543ce7469ee2c591e.bindTooltip(
+                `<div>
+                     Thiruvananthapuram (T151): 129 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a3d46a60a674e2b11f4f7a3fe85a8961 = L.circleMarker(
+                [8.5151, 76.9544],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.9654760117796704, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_a3d46a60a674e2b11f4f7a3fe85a8961.bindTooltip(
+                `<div>
+                     Thiruvananthapuram (T152): 98 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bef8502a2f3b0260a96c544c597268d6 = L.circleMarker(
+                [9.9195, 76.2488],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.090486584149215, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_bef8502a2f3b0260a96c544c597268d6.bindTooltip(
+                `<div>
+                     Kochi (T153): 457 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5b8a97ba062ac7f79c2877626a8ee1df = L.circleMarker(
+                [9.9407, 76.3157],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.054700782440045, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_5b8a97ba062ac7f79c2877626a8ee1df.bindTooltip(
+                `<div>
+                     Kochi (T154): 271 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_714f1f92ed32657b9761ed6f4adbb618 = L.circleMarker(
+                [9.8743, 76.2641],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.790077719685635, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_714f1f92ed32657b9761ed6f4adbb618.bindTooltip(
+                `<div>
+                     Kochi   (T155): 396 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4f8881b257693058fce12ede05895de0 = L.circleMarker(
+                [9.9565, 76.3263],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.41451279586191, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_4f8881b257693058fce12ede05895de0.bindTooltip(
+                `<div>
+                     Kochi (T156): 359 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7d305c5f769713f7373e9b0238dfc255 = L.circleMarker(
+                [20.3272, 85.8154],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.06951674225463, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_7d305c5f769713f7373e9b0238dfc255.bindTooltip(
+                `<div>
+                     Bhubaneswar   (T157): 136 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_00b5af1b0d9902953a95c52687c0477f = L.circleMarker(
+                [20.3252, 85.8057],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.682413907377263, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_00b5af1b0d9902953a95c52687c0477f.bindTooltip(
+                `<div>
+                     Bhubaneswar (T158): 188 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eb7528526aa7b332988b51b7e5abc09f = L.circleMarker(
+                [30.3645, 78.076],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.774934554525329, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_eb7528526aa7b332988b51b7e5abc09f.bindTooltip(
+                `<div>
+                     Dehradun (T159): 63 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_507c136fade3387bef74867206f759e2 = L.circleMarker(
+                [30.3314, 77.9923],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.438290172471491, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_507c136fade3387bef74867206f759e2.bindTooltip(
+                `<div>
+                     Dehradun (T160): 219 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f5db770dc1b1224d9251294b05c810ef = L.circleMarker(
+                [12.9013, 74.8796],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.174456493198102, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_f5db770dc1b1224d9251294b05c810ef.bindTooltip(
+                `<div>
+                     Mangaluru (T161): 176 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8cdfacf9df6387bde89292878a9a8c60 = L.circleMarker(
+                [12.955, 74.8154],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.946517452134223, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_8cdfacf9df6387bde89292878a9a8c60.bindTooltip(
+                `<div>
+                     Mangaluru (T162): 215 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_87a2d4da1b97c7547f553c7503439fd0 = L.circleMarker(
+                [15.3202, 75.1439],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.5672117963473937, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_87a2d4da1b97c7547f553c7503439fd0.bindTooltip(
+                `<div>
+                     Hubballi (T163): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ba722f6bee33fbc62004e799b95a0a62 = L.circleMarker(
+                [15.3554, 75.0774],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.29243520626695, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_ba722f6bee33fbc62004e799b95a0a62.bindTooltip(
+                `<div>
+                     Hubballi (T164): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c74b0168f2b24c7143ff86ffe4852bb0 = L.circleMarker(
+                [10.7748, 78.6905],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.764451699828638, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_c74b0168f2b24c7143ff86ffe4852bb0.bindTooltip(
+                `<div>
+                     Tiruchirappalli (T165): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6a2c0f9f009c5a8c5c2c5f31b9ecafe5 = L.circleMarker(
+                [11.3043, 75.7476],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.954795656734998, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_6a2c0f9f009c5a8c5c2c5f31b9ecafe5.bindTooltip(
+                `<div>
+                     Kozhikode (T167): 201 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_caca837578db5b0eb2ea373a2d964d24 = L.circleMarker(
+                [11.2022, 75.8297],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.905124837953327, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_caca837578db5b0eb2ea373a2d964d24.bindTooltip(
+                `<div>
+                     Kozhikode (T168): 68 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6a3b39d183c4ea7bad451c4c942359fc = L.circleMarker(
+                [32.717, 74.855],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.769696007084728, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_6a3b39d183c4ea7bad451c4c942359fc.bindTooltip(
+                `<div>
+                     Jammu (T169): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d71e410977a410030fab93f415e4bd19 = L.circleMarker(
+                [32.7068, 74.901],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.019960159204453, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_d71e410977a410030fab93f415e4bd19.bindTooltip(
+                `<div>
+                     Jammu (T170): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eca4c23c544d7cf3a3293fd185d896a6 = L.circleMarker(
+                [24.5769, 73.7292],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.094114250780011, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_eca4c23c544d7cf3a3293fd185d896a6.bindTooltip(
+                `<div>
+                     Udaipur (T171): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_24a1d46ee264703586751b7ca2f2ea90 = L.circleMarker(
+                [24.5892, 73.6601],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.3726843908080104, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_24a1d46ee264703586751b7ca2f2ea90.bindTooltip(
+                `<div>
+                     Udaipur (T172): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7a0212c51d021faf621fc7f11ac08334 = L.circleMarker(
+                [26.7861, 88.4425],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.392123885817164, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_7a0212c51d021faf621fc7f11ac08334.bindTooltip(
+                `<div>
+                     Siliguri (T173): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_aed774c134d1c739c94a773ed3c966a6 = L.circleMarker(
+                [11.9019, 79.8547],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.286335345030997, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_aed774c134d1c739c94a773ed3c966a6.bindTooltip(
+                `<div>
+                     Puducherry (T175): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_074e62e6126a259e603f78359d7bded1 = L.circleMarker(
+                [31.1246, 77.2268],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 2.9453352950046283, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_074e62e6126a259e603f78359d7bded1.bindTooltip(
+                `<div>
+                     Shimla (T176): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_494315cf528a26a33a50e177effd4adc = L.circleMarker(
+                [15.4482, 73.863],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.5425979167836705, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_494315cf528a26a33a50e177effd4adc.bindTooltip(
+                `<div>
+                     Panaji (T177): 127 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_569b6bd9a1e3513fb91c124c03399628 = L.circleMarker(
+                [24.8677, 93.989],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.7782270974625125, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_569b6bd9a1e3513fb91c124c03399628.bindTooltip(
+                `<div>
+                     Imphal (T178): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_019f2ea0b5060df52547f0530f3ea233 = L.circleMarker(
+                [25.5463, 91.8542],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.456877203488721, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_019f2ea0b5060df52547f0530f3ea233.bindTooltip(
+                `<div>
+                     Shillong (T179): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_48ae897be6c22b56eae5d2725adb4038 = L.circleMarker(
+                [23.8291, 91.2491],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.086259872402193, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_48ae897be6c22b56eae5d2725adb4038.bindTooltip(
+                `<div>
+                     Agartala (T180): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0a62caf496f8af75c621a5e3ba8cc459 = L.circleMarker(
+                [27.3696, 88.5698],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.4241787336527865, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_0a62caf496f8af75c621a5e3ba8cc459.bindTooltip(
+                `<div>
+                     Gangtok (T181): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_22d5e77a7303ca5a1d07cadb7c23eb46 = L.circleMarker(
+                [28.5791, 77.4382],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.142956348249516, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_22d5e77a7303ca5a1d07cadb7c23eb46.bindTooltip(
+                `<div>
+                     Noida (T182): 443 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_82ffa8a5ee01595be58788e462b8da95 = L.circleMarker(
+                [28.5904, 77.3335],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.10122938431264, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_82ffa8a5ee01595be58788e462b8da95.bindTooltip(
+                `<div>
+                     Noida (T183): 259 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_41961d99527af44f560c4600b10eb366 = L.circleMarker(
+                [28.5586, 77.3804],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.230145226757205, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_41961d99527af44f560c4600b10eb366.bindTooltip(
+                `<div>
+                     NOIDA (T184): 588 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d8aaefa62614026313673f779a526a60 = L.circleMarker(
+                [28.557, 77.4228],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.913966520026977, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_d8aaefa62614026313673f779a526a60.bindTooltip(
+                `<div>
+                     Noida (T185): 442 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_583aa9d7ba1fabd548f061589234b4bc = L.circleMarker(
+                [28.4101, 76.9942],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.9833101206606365, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_583aa9d7ba1fabd548f061589234b4bc.bindTooltip(
+                `<div>
+                     Gurugram (T186): 469 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_720c1fa6914e8bb16b11c6c038740a57 = L.circleMarker(
+                [28.4961, 77.0068],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.704476116744694, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_720c1fa6914e8bb16b11c6c038740a57.bindTooltip(
+                `<div>
+                     Gurugram (T187): 382 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a81597b3e4debb9e496e0f6d364cab56 = L.circleMarker(
+                [28.4082, 76.9803],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.329165037789691, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_a81597b3e4debb9e496e0f6d364cab56.bindTooltip(
+                `<div>
+                     Gurugram (T188): 325 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_72711f30e5dfe0dd561d713849e0754c = L.circleMarker(
+                [28.4951, 77.0723],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5612498809297, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_72711f30e5dfe0dd561d713849e0754c.bindTooltip(
+                `<div>
+                     Gurugram (T189): 442 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c30297709f212feec5a0d050f9cf897e = L.circleMarker(
+                [17.9157, 79.6484],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.588175023601831, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_c30297709f212feec5a0d050f9cf897e.bindTooltip(
+                `<div>
+                     Warangal (T190): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bd6da636edddb34e5f675bfa3d5e1f27 = L.circleMarker(
+                [17.9333, 79.6144],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0155946010522525, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_bd6da636edddb34e5f675bfa3d5e1f27.bindTooltip(
+                `<div>
+                     Warangal (T191): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5b6e91f4a9850564816a4d437dfd37eb = L.circleMarker(
+                [15.8428, 74.4382],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.895510236156491, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_5b6e91f4a9850564816a4d437dfd37eb.bindTooltip(
+                `<div>
+                     Belagavi (T192): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_49ce25a53cdf6d9c7da6aed44b4b6a60 = L.circleMarker(
+                [15.8716, 74.4908],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0743097574926725, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_49ce25a53cdf6d9c7da6aed44b4b6a60.bindTooltip(
+                `<div>
+                     Belagavi (T193): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7f307b2b1bed0f0ece494717044792f4 = L.circleMarker(
+                [31.3188, 75.5799],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.704726710568541, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_7f307b2b1bed0f0ece494717044792f4.bindTooltip(
+                `<div>
+                     Jalandhar (T194): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5c95740dd569dee287809aa154a8ba16 = L.circleMarker(
+                [31.3364, 75.6075],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.8373546489791295, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_5c95740dd569dee287809aa154a8ba16.bindTooltip(
+                `<div>
+                     Jalandhar (T195): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_09adee6d2fa93990a64c9e0924c8b0d3 = L.circleMarker(
+                [28.3801, 79.477],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.959838707054898, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_09adee6d2fa93990a64c9e0924c8b0d3.bindTooltip(
+                `<div>
+                     Bareilly (T196): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1ca599b6bd9b0686f17d44840596a21e = L.circleMarker(
+                [28.3999, 79.4896],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.352569476429054, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_1ca599b6bd9b0686f17d44840596a21e.bindTooltip(
+                `<div>
+                     Bareilly (T197): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_84cebf5d26c099cc287e06a81a62d64d = L.circleMarker(
+                [20.4583, 85.9379],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.421538193886829, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_84cebf5d26c099cc287e06a81a62d64d.bindTooltip(
+                `<div>
+                     Cuttack (T198): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_55eb277d5b9f0e66d96bf863bd033eb5 = L.circleMarker(
+                [20.4292, 85.8938],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.039841267341661, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_55eb277d5b9f0e66d96bf863bd033eb5.bindTooltip(
+                `<div>
+                     Cuttack (T199): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a8eaef19aae5c90da0367c93fd6f6b14 = L.circleMarker(
+                [16.7525, 74.2767],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.748684028233506, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_a8eaef19aae5c90da0367c93fd6f6b14.bindTooltip(
+                `<div>
+                     Kolhapur (T200): 170 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5c956bd2f7c1a83cd8c15bab179d574f = L.circleMarker(
+                [16.7252, 74.2907],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.263078946776307, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_5c956bd2f7c1a83cd8c15bab179d574f.bindTooltip(
+                `<div>
+                     Kolhapur (T201): 89 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_991eb4eeb552d2f8acabf77813611581 = L.circleMarker(
+                [26.4319, 74.6568],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 2.8548204847240397, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_991eb4eeb552d2f8acabf77813611581.bindTooltip(
+                `<div>
+                     Ajmer (T202): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_63d9a2102b4a60c7430c6cdcd0fb3536 = L.circleMarker(
+                [21.8063, 72.1137],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.784838173555112, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_63d9a2102b4a60c7430c6cdcd0fb3536.bindTooltip(
+                `<div>
+                     Bhavnagar (T203): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3afa1d32674852fefb1abe6ecf5861b2 = L.circleMarker(
+                [13.6685, 79.4402],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.2365104665364517, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_3afa1d32674852fefb1abe6ecf5861b2.bindTooltip(
+                `<div>
+                     Tirupati (T204): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8f0c6962dddd2cb2a64cb9eeb7649193 = L.circleMarker(
+                [11.68, 78.0937],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.843826218756514, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_8f0c6962dddd2cb2a64cb9eeb7649193.bindTooltip(
+                `<div>
+                     SALEM (T205): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8c95b253a39cbd8bce19d1e0bad91645 = L.circleMarker(
+                [11.673, 78.1303],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.519402615390667, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_8c95b253a39cbd8bce19d1e0bad91645.bindTooltip(
+                `<div>
+                     Salem (T206): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0e96041eb63d5f616dabd9bdc80870dc = L.circleMarker(
+                [10.5767, 76.213],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.530452516029718, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_0e96041eb63d5f616dabd9bdc80870dc.bindTooltip(
+                `<div>
+                     Thrissur (T207): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_67453f85f5717364613019d8d4ce5bbd = L.circleMarker(
+                [10.5116, 76.1696],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.7080992435478315, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_67453f85f5717364613019d8d4ce5bbd.bindTooltip(
+                `<div>
+                     Thrissur (T208): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a93b64345f48a94d02057d02f98a74c5 = L.circleMarker(
+                [22.825, 86.1862],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.664014192112252, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_a93b64345f48a94d02057d02f98a74c5.bindTooltip(
+                `<div>
+                     Jamshedpur (T209): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e87968bb319c08a45bc3386af43f4b0d = L.circleMarker(
+                [22.7507, 86.199],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.731621631409058, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_e87968bb319c08a45bc3386af43f4b0d.bindTooltip(
+                `<div>
+                     Jamshedpur (T210): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_34c4b11d6ad64353de55224dd20e830f = L.circleMarker(
+                [12.9699, 79.1878],
+                {"bubblingMouseEvents": true, "color": "#0072B2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0072B2", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3.4604912945996555, "stroke": true, "weight": 1}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+        
+    
+            circle_marker_34c4b11d6ad64353de55224dd20e830f.bindTooltip(
+                `<div>
+                     Vellore (T211): 0 customers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var layer_control_f4458cb5ab1887b6560398e7e44e28ee_layers = {
+                base_layers : {
+                    "Esri World Street Map" : tile_layer_bad926543597fab7a9853f0ddd8a37b1,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_f4458cb5ab1887b6560398e7e44e28ee = L.control.layers(
+                layer_control_f4458cb5ab1887b6560398e7e44e28ee_layers.base_layers,
+                layer_control_f4458cb5ab1887b6560398e7e44e28ee_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_f2f73e385a1507ae761ffda0adcf4d8a);
+
+        
+</script>
+</html>
