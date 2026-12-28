@@ -1,0 +1,7 @@
+PlanID,PlanName,SpeedMbps,ListPriceINR,PlanCategory
+P40,Basic 40,40,499,Basic
+P100,Standard 100,100,699,Standard
+P150,Standard 150 + OTT,150,899,Standard
+P300,Premium 300,300,1099,Premium
+P500,Premium 500 + OTT,500,1399,Premium
+P1000,Ultra 1 Gbps,1000,1999,Ultra

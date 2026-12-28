@@ -1,0 +1,114 @@
+WORKORA TASK KIT
+Data Analytics - Task 5 of 7: Interactive Dashboard Development
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+Zephyrlink Fibre is a made-up home broadband company. It started in Mumbai,
+Bengaluru and Pune in January 2023 and now sells fibre internet plans in
+more than 40 Indian cities. You will build an interactive dashboard for its
+leadership team from four related tables (68,059 monthly bills, 9,000
+customers, 6 plans and 41 cities): four KPI cards, filters for date range,
+region and plan category, and clear charts. You will publish it or record a
+short demo.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-dashboard-guide.pdf
+    The ideas in plain words, a worked example on made-up numbers, Power BI,
+    Tableau and Streamlit steps for each part of the task, how to check your
+    work, common problems and a checklist.
+- 2-dashboard-brief.pdf
+    The brief: the four tables and how they join, the KPI definitions with
+    check figures, formulas for Power BI, Tableau and Python, a layout plan,
+    an example chart and how to publish.
+- 3-dashboard-plan-and-demo.docx
+    Plan your dashboard, check your KPI numbers, test the filters and write
+    your demo script.
+- app.py
+    A Streamlit starter app (Python): loads and joins the data, with the
+    three filters, the four KPI cards and a revenue chart already working.
+    You add the other charts.
+- requirements.txt
+    The Python packages app.py needs (for pip and for Streamlit Community
+    Cloud).
+- data/monthly_bills.csv
+    68,059 rows. See data/README.txt.
+- data/customers.csv
+    9,000 rows. See data/README.txt.
+- data/plans.csv
+    6 rows. See data/README.txt.
+- data/cities.csv
+    41 rows. See data/README.txt.
+- data/README.txt
+    What every column means and how the four tables join.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-dashboard-guide.pdf, including the worked example, then
+    2-dashboard-brief.pdf, and choose your tool: Power BI, Tableau,
+    Streamlit or Plotly Dash.
+2.  Import the four files from the data folder into your tool and join them
+    as the data model shows.
+3.  Build the four KPI cards and check them against the check figures in the
+    brief.
+4.  Add the date range, Region and Category filters, and check that every
+    card and chart responds.
+5.  Add the charts and arrange the page: filters, KPI cards, trend, then
+    breakdowns. Check it on a phone-sized screen.
+6.  Publish the dashboard, or record a 2 to 3 minute walkthrough, using
+    3-dashboard-plan-and-demo.docx to plan it.
+
+WHAT TO HAND IN
+---------------
+- A public dashboard link (Tableau Public, Power BI or Streamlit Community
+  Cloud), or a Google Drive link to a video walkthrough that anyone with the
+  link can view.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] The four KPI cards match the check figures in the brief.
+[ ] Date range, Region and Category filters change every card and chart.
+[ ] The layout reads from top left, and every chart has a title and units.
+[ ] The link opens in a private browser window without your login.
+[ ] Your name and "Workora Data Analytics Task 5" are on the dashboard or in
+    the video.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Power BI documentation
+    https://learn.microsoft.com/en-us/power-bi/
+    Free desktop app: load CSV files, build relationships, measures, slicers
+    and maps.
+- Tableau Public
+    https://public.tableau.com/
+    Free Tableau. Your workbook is published to a public link you can
+    submit.
+- Streamlit documentation
+    https://docs.streamlit.io/
+    Build a web dashboard in Python; deploy it free on Streamlit Community
+    Cloud from GitHub.
+- Plotly Dash documentation
+    https://dash.plotly.com/
+    Another Python option for interactive dashboards.
+
+PLEASE NOTE
+-----------
+- Zephyrlink Fibre is a made-up company, and all the data in this kit is
+  made up for practice. City names and map positions are real; everything
+  measured about them is invented. Do not use the numbers for business
+  decisions.
+- app.py runs on Python 3.10 or newer. Run "pip install -r
+  requirements.txt", then "streamlit run app.py" in this folder. Keep the
+  data folder next to app.py.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.

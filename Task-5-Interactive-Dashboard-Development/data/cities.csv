@@ -1,0 +1,42 @@
+City,State,Region,Latitude,Longitude,LaunchMonth
+Mumbai,Maharashtra,West,19.076,72.878,2023-01
+Delhi,Delhi,North,28.704,77.102,2023-04
+Bengaluru,Karnataka,South,12.972,77.595,2023-01
+Hyderabad,Telangana,South,17.385,78.487,2023-06
+Chennai,Tamil Nadu,South,13.083,80.271,2023-09
+Kolkata,West Bengal,East,22.573,88.364,2024-02
+Pune,Maharashtra,West,18.52,73.857,2023-01
+Ahmedabad,Gujarat,West,23.023,72.571,2023-10
+Jaipur,Rajasthan,North,26.912,75.787,2024-01
+Surat,Gujarat,West,21.17,72.831,2024-03
+Lucknow,Uttar Pradesh,North,26.847,80.947,2024-04
+Nagpur,Maharashtra,West,21.146,79.088,2024-01
+Indore,Madhya Pradesh,Central,22.72,75.858,2024-05
+Thane,Maharashtra,West,19.218,72.978,2023-03
+Bhopal,Madhya Pradesh,Central,23.26,77.413,2024-09
+Visakhapatnam,Andhra Pradesh,South,17.687,83.218,2025-01
+Vadodara,Gujarat,West,22.307,73.181,2024-06
+Ghaziabad,Uttar Pradesh,North,28.669,77.454,2024-02
+Ludhiana,Punjab,North,30.901,75.857,2025-02
+Nashik,Maharashtra,West,19.998,73.79,2024-08
+Faridabad,Haryana,North,28.408,77.318,2024-07
+Rajkot,Gujarat,West,22.304,70.802,2025-03
+Amritsar,Punjab,North,31.634,74.872,2025-06
+Ranchi,Jharkhand,East,23.344,85.31,2025-07
+Coimbatore,Tamil Nadu,South,11.017,76.956,2024-04
+Vijayawada,Andhra Pradesh,South,16.506,80.648,2025-04
+Madurai,Tamil Nadu,South,9.925,78.12,2025-01
+Raipur,Chhattisgarh,Central,21.251,81.63,2025-08
+Guwahati,Assam,Northeast,26.144,91.736,2025-05
+Chandigarh,Chandigarh,North,30.733,76.779,2024-03
+Mysuru,Karnataka,South,12.296,76.639,2024-10
+Thiruvananthapuram,Kerala,South,8.524,76.937,2025-02
+Kochi,Kerala,South,9.931,76.267,2024-02
+Bhubaneswar,Odisha,East,20.296,85.825,2025-03
+Dehradun,Uttarakhand,North,30.317,78.032,2025-09
+Mangaluru,Karnataka,South,12.915,74.856,2025-04
+Kozhikode,Kerala,South,11.259,75.78,2025-10
+Panaji,Goa,West,15.491,73.828,2025-11
+Noida,Uttar Pradesh,North,28.535,77.391,2023-08
+Gurugram,Haryana,North,28.459,77.027,2023-05
+Kolhapur,Maharashtra,West,16.705,74.243,2025-07
